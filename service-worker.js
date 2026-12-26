@@ -1,6 +1,6 @@
 // Tom Training PWA — bump VERSION on every deploy so the new build
 // activates on next open (update toast in index.html triggers SKIP_WAITING).
-const VERSION = 'tom-training-v2';
+const VERSION = 'tom-training-v3';
 const ASSETS = [
  "./",
  "./index.html",
@@ -52,7 +52,13 @@ const ASSETS = [
  "./videos/ex41.mp4",
  "./videos/ex42.mp4",
  "./videos/ex43.mp4",
- "./videos/ex44.mp4"
+ "./videos/ex44.mp4",
+ "./videos/ex45.mp4",
+ "./videos/ex46.mp4",
+ "./videos/ex47.mp4",
+ "./videos/ex48.mp4",
+ "./videos/ex49.mp4",
+ "./videos/ex50.mp4"
 ];
 
 self.addEventListener('install', (e) => {
