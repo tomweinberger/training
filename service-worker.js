@@ -1,6 +1,6 @@
 // Tom Training PWA — bump VERSION on every deploy so the new build
 // activates on next open (update toast in index.html triggers SKIP_WAITING).
-const VERSION = 'tom-training-v1';
+const VERSION = 'tom-training-v2';
 const ASSETS = [
  "./",
  "./index.html",
